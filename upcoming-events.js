@@ -18,7 +18,7 @@ const upcomingEvents = [
     date: "12月19日：(Sat)",
     title: "クリスマスコンサート（シークレットライブ）",
     venue: "鹿児島市内",
-    time: "①15:00〜　②16:00～"
+    time: "①13:30〜　②14:45～"
   },
   {
     date: "12月24日：(Thu)",
