@@ -43,7 +43,38 @@ const songs = [
         title: "パウ・パトロール ジブリメドレー",
         artist: "",
         lyrics: "",
-        medley: []
+        medley: [
+            {
+                title: "パウ・パトロール",
+                artist: "",
+                lyrics: "https://www.utatime.com/lyrics/paw-patrol/paw-patrol/"
+            },
+            {
+                title: "さんぽ",
+                artist: "井上あずみ",
+                lyrics: "https://www.uta-net.com/song/10772/"
+            },
+            {
+                title: "ルージュの伝言",
+                artist: "松任谷由実",
+                lyrics: "https://www.uta-net.com/movie/4854/"
+            },
+            {
+                title: "海の見える街",
+                artist: "",
+                lyrics: ""
+            },
+            {
+                title: "仕事はじめ",
+                artist: "",
+                lyrics: ""
+            },
+            {
+                title: "となりのトトロ",
+                artist: "井上あずみ",
+                lyrics: "https://www.uta-net.com/song/5064/"
+            }
+        ]
     },
     {
         order: "0103",
