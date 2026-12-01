@@ -18,8 +18,8 @@ const stage1Time = "14:00";
 const stage2Time = "16:00";
 
 // 2026年10月04日 15:00 ～ 19:00
-const lyricsAvailableFrom = "2026-12-01T14:00:00";
-const lyricsAvailableUntil = "2026-12-01T20:00:00";
+const lyricsAvailableFrom = "2026-12-24T13:00:00";
+const lyricsAvailableUntil = "2026-12-24T18:00:00";
 
 
 
