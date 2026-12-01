@@ -144,7 +144,7 @@ const songs = [
     {
         order: "0205",
         stage: "STAGE 2",
-        title: "レット・イット・ゴー ~ありのままで~"
+        title: "レット・イット・ゴー ~ありのままで~",
         artist: "松 たか子",
         lyrics: "https://www.uta-net.com/song/163665/",
         medley: []
