@@ -4,8 +4,8 @@
 // ========================================
 
 const concertDate = "";
-const concertTitle = "イオンモールKagoshima BAYクリスマスコンサート";
-const concertVenue = "イオンモールKagoshima BAY";
+const concertTitle = "";
+const concertVenue = "";
 
 // ステージ別 開演時間
 const stage1Time = "14:00";
