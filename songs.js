@@ -3,9 +3,9 @@
 // 自動生成
 // ========================================
 
-const concertDate = "";
-const concertTitle = "";
-const concertVenue = "";
+const concertDate = "・";
+const concertTitle = "・";
+const concertVenue = "・";
 
 // ステージ別 開演時間
 const stage1Time = "14:00";
