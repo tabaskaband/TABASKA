@@ -22,9 +22,9 @@ const upcomingEvents = [
   },
   {
     date: "12月24日：(Thu)",
-    title: "近日公開",
-    venue: "",
-    time: ""
+    title: "イオンモール Kagoshima Bay クリスマスコンサート",
+    venue: "イオンモール Kagoshima Bay 1F 風の広場",
+    time: "①14:00～　②16:00～"
   },
 ];
 document.addEventListener("DOMContentLoaded", () => {
