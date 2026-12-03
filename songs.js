@@ -3,17 +3,17 @@
 // 自動生成
 // ========================================
 
-const concertDate = "";
-const concertTitle = "";
-const concertVenue = "";
+const concertDate = "・";
+const concertTitle = "・";
+const concertVenue = "・";
 
 // ステージ別 開演時間
 const stage1Time = "14:00";
 const stage2Time = "16:00";
 
 // 2026年10月04日 15:00 ～ 19:00
-const lyricsAvailableFrom = "2026-12-24T14:00:00";
-const lyricsAvailableUntil = "2026-12-24T19:00:00";
+const lyricsAvailableFrom = "2026-12-3T11:00:00";
+const lyricsAvailableUntil = "2026-12-3T19:00:00";
 
 
 
