@@ -209,8 +209,8 @@ const songs = [
         order: "0206",
         stage: "STAGE 2",
         title: "When You Wish Upon a Star",
-        artist: "May J.",
-        lyrics: "https://www.uta-net.com/song/196578/",
+        artist: "",
+        lyrics: "",
         medley: []
     },
     {
