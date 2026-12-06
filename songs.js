@@ -3,12 +3,12 @@
 // 自動生成
 // ========================================
 
-const concertDate = "2026年12月05日（土）";
-const concertTitle = "フラワーパーク冬の星空観察会";
-const concertVenue = "指宿フラワーパーク";
+const concertDate = "";
+const concertTitle = "";
+const concertVenue = "";
 
-// ステージ別 開演時間
-const stage1Time = "15:45";
+// ステージ別 開演時間17:45
+const stage1Time = "";
 const stage2Time = "17:45";
 
 // 歌詞リンク公開期間="2026-12-24T13:00:00";
