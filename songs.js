@@ -2,6 +2,7 @@
 // TABASKA songs.js
 // 自動生成
 // ========================================
+
 const concertDate = "2026年12月12日（土）";
 const concertTitle = "クリスマスコンサート";
 const concertVenue = "安らぎの里";
@@ -11,9 +12,8 @@ const stage1Time = "";
 const stage2Time = "";
 
 // 歌詞リンク公開期間
-const lyricsAvailableFrom = "2026-12-12T11:00:00";
+const lyricsAvailableFrom = "2026-12-12T14:00:00";
 const lyricsAvailableUntil = "2026-12-12T19:00:00";
-
 
 
 // ========================================
@@ -25,197 +25,38 @@ const songs = [
     {
         order: "0101",
         stage: "STAGE 1",
-        title: "パウ・パトロール_ジブリメドレー",
-        artist: "",
-        lyrics: "",
-        medley: [
-            {
-                title: "パウパトロール",
-                artist: "",
-                lyrics: "https://www.utatime.com/lyrics/paw-patrol/paw-patrol/"
-            },
-            {
-                title: "さんぽ",
-                artist: "井上あずみ",
-                lyrics: "https://www.uta-net.com/song/10772/"
-            },
-            {
-                title: "ルージュの伝言",
-                artist: "松任谷由実",
-                lyrics: "https://www.uta-net.com/movie/4854/"
-            },
-            {
-                title: "海の見える街",
-                artist: "曲名",
-                lyrics: ""
-            },
-            {
-                title: "仕事はじめ",
-                artist: "",
-                lyrics: ""
-            },
-            {
-                title: "となりのトトロ",
-                artist: "井上あずみ",
-                lyrics: "https://www.uta-net.com/song/5064/"
-            }
-        ]
-    },
-    {
-        order: "0102",
-        stage: "STAGE 1",
-        title: "崖の上のポニョ",
-        artist: "藤岡藤巻と大橋のぞみ",
-        lyrics: "https://www.uta-net.com/song/59165/",
-        medley: []
-    },
-    {
-        order: "0103",
-        stage: "STAGE 1",
-        title: "A Whole New World",
-        artist: "",
-        lyrics: "https://utaten.com/lyric/eb71008049/",
-        medley: []
-    },
-    {
-        order: "0104",
-        stage: "STAGE 1",
-        title: "Part of Your World",
-        artist: "",
-        lyrics: "",
-        medley: []
-    },
-    {
-        order: "0105",
-        stage: "STAGE 1",
-        title: "Autumn Leaves",
-        artist: "",
-        lyrics: "",
-        medley: []
-    },
-    {
-        order: "0106",
-        stage: "STAGE 1",
-        title: "The End of the World",
-        artist: "",
-        lyrics: "",
-        medley: []
-    },
-    {
-        order: "0107",
-        stage: "STAGE 1",
-        title: "夢をあきらめないで",
-        artist: "岡村孝子",
-        lyrics: "https://utaten.com/lyric/ja00001073/",
-        medley: []
-    },
-    {
-        order: "0108",
-        stage: "STAGE 1",
-        title: "かもめが翔んだ日",
-        artist: "渡辺真知子",
-        lyrics: "https://www.uta-net.com/song/1379/",
-        medley: []
-    },
-    {
-        order: "0109",
-        stage: "STAGE 1",
-        title: "サザンメドレー",
-        artist: "",
-        lyrics: "",
-        medley: [
-            {
-                title: "TSUNAMI",
-                artist: "サザンオールスターズ",
-                lyrics: "https://www.uta-net.com/song/12255/"
-            },
-            {
-                title: "いとしのエリー",
-                artist: "サザンオールスターズ",
-                lyrics: "https://www.uta-net.com/movie/702/"
-            },
-            {
-                title: "波乗りジョニー",
-                artist: "桑田佳祐",
-                lyrics: "https://www.uta-net.com/song/13297/"
-            }
-        ]
-    },
-    {
-        order: "0110",
-        stage: "STAGE 1",
-        title: "時代",
-        artist: "中島みゆき",
-        lyrics: "https://www.uta-net.com/song/2416/",
-        medley: []
-    },
-    {
-        order: "0201",
-        stage: "STAGE 2",
-        title: "アンパンマンメドレー",
-        artist: "",
-        lyrics: "",
-        medley: [
-            {
-                title: "アンパンマンのマーチ",
-                artist: "ドリーミング",
-                lyrics: "https://www.uta-net.com/song/7326/"
-            },
-            {
-                title: "勇気りんりん",
-                artist: "ドリーミング",
-                lyrics: "https://www.uta-net.com/song/9054/"
-            },
-            {
-                title: "アンパンマンたいそう",
-                artist: "ドリーミング",
-                lyrics: "https://www.uta-net.com/song/5508/"
-            }
-        ]
-    },
-    {
-        order: "0202",
-        stage: "STAGE 2",
-        title: "夢をかなえてドラえもん",
-        artist: "mao",
-        lyrics: "https://www.uta-net.com/song/55129/",
-        medley: []
-    },
-    {
-        order: "0203",
-        stage: "STAGE 2",
         title: "SantaClaus Is Coming To Town",
         artist: "",
         lyrics: "",
         medley: []
     },
     {
-        order: "0204",
-        stage: "STAGE 2",
+        order: "0102",
+        stage: "STAGE 1",
         title: "White Christmas",
         artist: "",
         lyrics: "",
         medley: []
     },
     {
-        order: "0205",
-        stage: "STAGE 2",
-        title: "Someday My Prince Will Come",
-        artist: "",
-        lyrics: "",
+        order: "0103",
+        stage: "STAGE 1",
+        title: "サザエさん",
+        artist: "宇野ゆう子",
+        lyrics: "https://www.uta-net.com/song/7362/",
         medley: []
     },
     {
-        order: "0206",
-        stage: "STAGE 2",
-        title: "When You Wish Upon a Star",
-        artist: "",
-        lyrics: "",
+        order: "0104",
+        stage: "STAGE 1",
+        title: "木綿のハンカチーフ",
+        artist: "太田裕美",
+        lyrics: "https://www.uta-net.com/song/4548/",
         medley: []
     },
     {
-        order: "0207",
-        stage: "STAGE 2",
+        order: "0105",
+        stage: "STAGE 1",
         title: "チューリップメドレー",
         artist: "",
         lyrics: "",
@@ -238,16 +79,40 @@ const songs = [
         ]
     },
     {
-        order: "0208",
-        stage: "STAGE 2",
-        title: "星空のディスタンス",
-        artist: "THE ALFEE",
-        lyrics: "https://www.uta-net.com/song/4163/",
+        order: "0106",
+        stage: "STAGE 1",
+        title: "ウイスキーが、お好きでしょ",
+        artist: "石川さゆり",
+        lyrics: "https://www.uta-net.com/song/43294/",
         medley: []
     },
     {
-        order: "0209",
-        stage: "STAGE 2",
+        order: "0107",
+        stage: "STAGE 1",
+        title: "夜霧よ今夜も有難う",
+        artist: "石原裕次郎",
+        lyrics: "https://www.uta-net.com/song/559/",
+        medley: []
+    },
+    {
+        order: "0108",
+        stage: "STAGE 1",
+        title: "かもめが翔んだ日",
+        artist: "渡辺真知子",
+        lyrics: "https://www.uta-net.com/song/1379/",
+        medley: []
+    },
+    {
+        order: "0109",
+        stage: "STAGE 1",
+        title: "時代",
+        artist: "中島みゆき",
+        lyrics: "https://www.uta-net.com/song/2416/",
+        medley: []
+    },
+    {
+        order: "0110",
+        stage: "STAGE 1",
         title: "昭和歌謡曲メドレー",
         artist: "",
         lyrics: "",
@@ -264,7 +129,7 @@ const songs = [
             },
             {
                 title: "あずさ２号",
-                artist: "狩人 あずさ2号",
+                artist: "狩人",
                 lyrics: "https://www.uta-net.com/song/247/"
             },
             {
@@ -284,19 +149,10 @@ const songs = [
             },
             {
                 title: "また逢う日まで",
-                artist: "平井大",
-                lyrics: "https://www.uta-net.com/song/180824/"
+                artist: "尾崎紀世彦",
+                lyrics: "https://www.uta-net.com/song/4244/"
             }
         ]
-    },
-    {
-        order: "0210",
-        stage: "STAGE 2",
-        title: "第九",
-        artist: "",
-        lyrics: "",
-        medley: []
-    },
-
+    }
 
 ];
