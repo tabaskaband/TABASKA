@@ -2,18 +2,18 @@
 // TABASKA songs.js
 // 自動生成
 // ========================================
+const concertDate = "2026年12月12日（土）";
+const concertTitle = "クリスマスコンサート";
+const concertVenue = "安らぎの里";
 
-const concertDate = "";
-const concertTitle = "";
-const concertVenue = "";
-
-// ステージ別 開演時間17:45
+// ステージ別 開演時間
 const stage1Time = "";
-const stage2Time = "17:45";
+const stage2Time = "";
 
-// 歌詞リンク公開期間="2026-12-24T13:00:00";
-const lyricsAvailableFrom = "2026-12-05T08:00:00";
-const lyricsAvailableUntil = "2026-12-05T19:30:00";
+// 歌詞リンク公開期間
+const lyricsAvailableFrom = "2026-12-12T11:00:00";
+const lyricsAvailableUntil = "2026-12-12T19:00:00";
+
 
 
 // ========================================
