@@ -3,12 +3,6 @@
 const upcomingEvents = [
   
   {
-    date: "12月12日：(Sat)",
-    title: "クリスマスコンサート（シークレットライブ）",
-    venue: "姶良市内",
-    time: "14:00～"
-  },
-  {
     date: "12月19日：(Sat)",
     title: "クリスマスコンサート（シークレットライブ）",
     venue: "鹿児島市内",
