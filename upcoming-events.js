@@ -27,7 +27,7 @@ const upcomingEvents = [
     time: ""
   },
     {
-    date: "2月17日：(Wen)",
+    date: "2月17日：(Wed)",
     title: "近日公開",
     venue: "",
     time: ""
