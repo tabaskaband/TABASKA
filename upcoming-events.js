@@ -14,6 +14,24 @@ const upcomingEvents = [
     venue: "イオンモール Kagoshima Bay 1F 風の広場",
     time: "①14:00～　②16:00～"
   },
+    {
+    date: "2月7日：(Sun)",
+    title: "近日公開",
+    venue: "",
+    time: ""
+  },
+    {
+    date: "2月11日：(Thu)",
+    title: "近日公開",
+    venue: "",
+    time: ""
+  },
+    {
+    date: "2月17日：(Wen)",
+    title: "近日公開",
+    venue: "",
+    time: ""
+  },
 ];
 document.addEventListener("DOMContentLoaded", () => {
   // Aboutの直後にTABASKA紹介動画を追加
