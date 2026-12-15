@@ -3,9 +3,9 @@
 // 自動生成
 // ========================================
 
-const concertDate = "2026年12月12日（土）";
-const concertTitle = "クリスマスコンサート";
-const concertVenue = "安らぎの里";
+const concertDate = "";
+const concertTitle = "";
+const concertVenue = "";
 
 // ステージ別 開演時間
 const stage1Time = "";
