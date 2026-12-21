@@ -3,12 +3,6 @@
 const upcomingEvents = [
   
   {
-    date: "12月19日：(Sat)",
-    title: "クリスマスコンサート（シークレットライブ）",
-    venue: "鹿児島市内",
-    time: "①13:30〜　②14:45～"
-  },
-  {
     date: "12月24日：(Thu)",
     title: "イオンモール Kagoshima Bay クリスマスコンサート",
     venue: "イオンモール Kagoshima Bay 1F 風の広場",
