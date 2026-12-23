@@ -12,7 +12,7 @@ const stage1Time = "14:00";
 const stage2Time = "16:00";
 
 // 歌詞リンク公開期間
-const lyricsAvailableFrom = "2026-12-22T13:00:00";
+const lyricsAvailableFrom = "2026-12-24T13:00:00";
 const lyricsAvailableUntil = "2026-12-24T19:00:00";
 
 
