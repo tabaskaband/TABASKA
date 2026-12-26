@@ -1,12 +1,7 @@
 // 出演予定データ
 // 公開の許可が出た予定だけ、以下の配列に追加してください。
 const upcomingEvents = [
- {
-    date: "12月24日：(Thu)",
-    title: "イオンモール Kagoshima Bay クリスマスコンサート",
-    venue: "イオンモール Kagoshima Bay 1F 風の広場",
-    time: "①14:00～　②16:00～"
-  },
+
     {
     date: "2月7日：(Sun)",
     title: "近日公開",
