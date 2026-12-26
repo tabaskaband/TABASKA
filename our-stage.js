@@ -10,7 +10,8 @@ const ourStageCards = [
     alt: "TABASKA イオンモール鹿児島 MALL de Music",
     groups: [
       { name: "鹿児島中央駅前アミュ広場", details: ["桜島・錦江湾ジオパークイベント など"] },
-      { name: "イオンモールKAGOSHIMA BAY", details: ["夏祭り",
+      { name: "イオンモールKAGOSHIMA BAY", details: ["クリスマスコンサート",
+                                               "夏祭り",
                                                "Summer Stage",
                                                "MALL de Music"] },
       { name: "イオンタウン姶良", details: ["サマーコンサート",
