@@ -3,17 +3,17 @@
 // 自動生成 完成
 // ========================================
 
-const concertDate = "2026年12月24日（木）";
-const concertTitle = "イオンモールKagoshima BAYクリスマスコンサート";
-const concertVenue = "イオンモールKagoshima BAY";
+const concertDate = "";
+const concertTitle = "";
+const concertVenue = "";
 
-// ステージ別 開演時間
-const stage1Time = "14:00";
-const stage2Time = "16:00";
+// ステージ別 開演時間 16:00
+const stage1Time = "";
+const stage2Time = "";
 
-// 歌詞リンク公開期間
-const lyricsAvailableFrom = "2026-12-24T10:00:00";
-const lyricsAvailableUntil = "2026-12-24T19:00:00";
+// 歌詞リンク公開期間 "2026-12-24T10:00:00"
+const lyricsAvailableFrom = "";
+const lyricsAvailableUntil = "";
 
 
 // ========================================
